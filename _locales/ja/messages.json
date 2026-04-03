@@ -1,0 +1,56 @@
+{
+  "extName": {
+    "message": "Calendar View Switcher"
+  },
+  "extDescription": {
+    "message": "カレンダーのビュー（日/週/月）切替時に、表示するカレンダーを自動で切り替えます"
+  },
+  "headerTitle": {
+    "message": "Calendar View Switcher"
+  },
+  "colCalendar": {
+    "message": "カレンダー"
+  },
+  "colDay": {
+    "message": "日"
+  },
+  "colWeek": {
+    "message": "週"
+  },
+  "colMonth": {
+    "message": "月"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "rescan": {
+    "message": "再スキャン"
+  },
+  "rescanTitle": {
+    "message": "サイドバーを再スキャンしてカレンダー一覧を更新します"
+  },
+  "rescanning": {
+    "message": "再スキャン中..."
+  },
+  "rescanResult": {
+    "message": "$COUNT$件検出",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "rescanFailed": {
+    "message": "再スキャンに失敗しました"
+  },
+  "loading": {
+    "message": "カレンダーを読み込み中..."
+  },
+  "openGoogleCalendar": {
+    "message": "Google Calendar のタブを開いた状態で設定してください。"
+  },
+  "noCalendarsFound": {
+    "message": "カレンダーが見つかりませんでした。サイドバーが表示されているか確認してください。"
+  },
+  "communicationFailed": {
+    "message": "Google Calendar との通信に失敗しました。ページを再読み込みしてください。"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "extName": {
+    "message": "Calendar View Switcher"
+  },
+  "extDescription": {
+    "message": "Automatically switch visible calendars based on the current view (day/week/month)"
+  },
+  "headerTitle": {
+    "message": "Calendar View Switcher"
+  },
+  "colCalendar": {
+    "message": "Calendar"
+  },
+  "colDay": {
+    "message": "Day"
+  },
+  "colWeek": {
+    "message": "Week"
+  },
+  "colMonth": {
+    "message": "Mon"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "rescan": {
+    "message": "Rescan"
+  },
+  "rescanTitle": {
+    "message": "Rescan the sidebar to refresh the calendar list"
+  },
+  "rescanning": {
+    "message": "Rescanning..."
+  },
+  "rescanResult": {
+    "message": "$COUNT$ calendars found",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "rescanFailed": {
+    "message": "Rescan failed"
+  },
+  "loading": {
+    "message": "Loading calendars..."
+  },
+  "openGoogleCalendar": {
+    "message": "Please open a Google Calendar tab first."
+  },
+  "noCalendarsFound": {
+    "message": "No calendars found. Make sure the sidebar is visible."
+  },
+  "communicationFailed": {
+    "message": "Failed to communicate with Google Calendar. Please reload the page."
+  }
+}
